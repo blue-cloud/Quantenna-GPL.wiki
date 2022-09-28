@@ -24,5 +24,5 @@
 * tor
 
 # Reference:
-https://github.com/RMerl/asuswrt-merlin.ng/wiki
-https://buildroot.org/
+* https://github.com/RMerl/asuswrt-merlin.ng/wiki
+* https://buildroot.org/
