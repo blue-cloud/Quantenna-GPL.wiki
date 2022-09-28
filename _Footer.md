@@ -1,5 +1,8 @@
 # Applications to update:
-
+* hostapd
+* wpa_supplicant
+* lighttpd
+* dnsmasq
 * iptables
 * ebtables
 * dropbear
@@ -15,7 +18,6 @@
 * vsftpd
 * tcpdump
 * ethtool
-* dnsmasq
 * curl
 * traceroute
 
