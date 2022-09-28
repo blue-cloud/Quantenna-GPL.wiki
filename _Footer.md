@@ -14,6 +14,9 @@
 * vsftpd
 * tcpdump
 * ethtool
+* dnsmasq
+* curl
+* traceroute
 
 # Reference:
 https://github.com/RMerl/asuswrt-merlin.ng/wiki
