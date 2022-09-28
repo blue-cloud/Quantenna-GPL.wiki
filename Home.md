@@ -8,4 +8,4 @@ Debian 11
 # How to build
 
 `$ make topaz_config`
-`$ make -jN fromscratch  # N: number of jobs` 
+`$ make fromscratch`
