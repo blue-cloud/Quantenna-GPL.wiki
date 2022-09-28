@@ -9,6 +9,8 @@
 * iperf
 * iperf3
 * busybox
+* socat
+* netcat
 * dhclient
 * bridge-utils
 * iproute2
