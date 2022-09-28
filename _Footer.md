@@ -20,6 +20,8 @@
 * ethtool
 * curl
 * traceroute
+* openvpn
+* tor
 
 # Reference:
 https://github.com/RMerl/asuswrt-merlin.ng/wiki
